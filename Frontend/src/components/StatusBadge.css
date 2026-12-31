@@ -1,0 +1,54 @@
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding-inline: 0.65rem;
+  padding-block: 0.25rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.status-dot {
+  inline-size: 7px;
+  block-size: 7px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.badge-approved,
+.badge-active,
+.badge-completed {
+  background-color: var(--green-100);
+  color: var(--green-700);
+  border-color: #bbf7d0;
+}
+
+.badge-pending,
+.badge-on-leave {
+  background-color: var(--orange-100);
+  color: var(--orange-700);
+  border-color: #fed7aa;
+}
+
+.badge-rejected,
+.badge-inactive,
+.badge-cancelled {
+  background-color: var(--red-100);
+  color: var(--red-700);
+  border-color: #fecaca;
+}
+
+.badge-scheduled {
+  background-color: var(--navy-100);
+  color: var(--navy-800);
+  border-color: #cbd5e1;
+}
+
+.badge-default {
+  background-color: var(--purple-100);
+  color: var(--purple-700);
+  border-color: #ddd6fe;
+}

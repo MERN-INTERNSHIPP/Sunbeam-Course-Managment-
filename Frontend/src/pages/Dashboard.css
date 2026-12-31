@@ -1,0 +1,157 @@
+.dashboard-banner {
+  border-radius: var(--radius-lg);
+  padding: clamp(1.25rem, 3vw, 1.85rem);
+  color: var(--white);
+  margin-block-end: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  box-shadow: var(--shadow-md);
+}
+
+.dashboard-banner.admin-banner {
+  background: linear-gradient(125deg, var(--navy-950) 0%, var(--navy-800) 70%, #2a528a 100%);
+}
+
+.dashboard-banner.staff-banner {
+  background: linear-gradient(125deg, #064e3b 0%, var(--green-700) 70%, var(--green-600) 100%);
+}
+
+.dashboard-banner h2 {
+  font-size: clamp(1.25rem, 2.5vw, 1.65rem);
+  font-weight: 800;
+  margin-block-end: 0.3rem;
+}
+
+.dashboard-banner p {
+  font-size: 0.94rem;
+  opacity: 0.92;
+  max-inline-size: 60ch;
+}
+
+.banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.banner-btn {
+  background-color: var(--white);
+  color: var(--navy-900);
+}
+
+.banner-btn:hover {
+  background-color: #f1f5f9;
+}
+
+.staff-banner .banner-btn {
+  color: var(--green-700);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-block-end: 1.5rem;
+}
+
+/* Horizontal Workflow Strip */
+.workflow-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.75rem;
+  margin-block-end: 1.5rem;
+}
+
+.workflow-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-block-start: 4px solid var(--navy-800);
+  text-decoration: none;
+  color: inherit;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.12s ease, box-shadow 0.15s ease;
+}
+
+.workflow-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  text-decoration: none;
+}
+
+.workflow-tile.tone-navy { border-block-start-color: var(--navy-800); }
+.workflow-tile.tone-green { border-block-start-color: var(--green-600); }
+.workflow-tile.tone-orange { border-block-start-color: var(--orange-600); }
+.workflow-tile.tone-purple { border-block-start-color: var(--purple-600); }
+
+.workflow-tile-step {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.workflow-tile strong {
+  font-size: 0.96rem;
+  color: var(--navy-900);
+}
+
+.workflow-tile span {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.25rem;
+}
+
+.mini-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.mini-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding: 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-subtle);
+}
+
+.mini-item-main {
+  min-inline-size: 0;
+}
+
+.mini-item-title {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--navy-900);
+}
+
+.mini-item-meta {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-block-start: 0.15rem;
+}
+
+.view-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}

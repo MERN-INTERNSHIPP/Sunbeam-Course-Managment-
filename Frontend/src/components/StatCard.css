@@ -1,0 +1,53 @@
+.stat-card {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid var(--navy-800);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.stat-card.accent-navy { border-inline-start-color: var(--navy-800); }
+.stat-card.accent-green { border-inline-start-color: var(--green-600); }
+.stat-card.accent-orange { border-inline-start-color: var(--orange-600); }
+.stat-card.accent-purple { border-inline-start-color: var(--purple-600); }
+.stat-card.accent-red { border-inline-start-color: var(--red-700); }
+
+.stat-label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-block-end: 0.25rem;
+}
+
+.stat-value {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--navy-900);
+}
+
+.stat-subtitle {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-block-start: 0.2rem;
+}
+
+.stat-icon {
+  inline-size: 46px;
+  block-size: 46px;
+  border-radius: var(--radius-md);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.stat-icon.accent-navy { background-color: var(--navy-50); color: var(--navy-800); }
+.stat-icon.accent-green { background-color: var(--green-50); color: var(--green-700); }
+.stat-icon.accent-orange { background-color: var(--orange-50); color: var(--orange-700); }
+.stat-icon.accent-purple { background-color: var(--purple-50); color: var(--purple-700); }
+.stat-icon.accent-red { background-color: var(--red-50); color: var(--red-700); }
